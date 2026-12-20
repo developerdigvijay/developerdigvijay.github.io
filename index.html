@@ -7,17 +7,32 @@
   <meta name="description"
     content="Digvijay is a frontend developer building responsive websites, interactive interfaces, and landing pages." />
   <title>Digvijay | Frontend Developer</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
   <link rel="stylesheet" href="CSS/style.css" />
 
 </head>
 
 <body>
+  <!--
+    From Uiverse.io by krlozCJ - https://uiverse.io/krlozCJ/horrible-fish-14
+    MIT License, Copyright (c) krlozCJ (Carlos Juárez)
+  -->
+  <div class="site-loader" role="status" aria-label="Loading portfolio">
+    <div class="site-loader__orbit" aria-hidden="true">
+      <div class="site-loader__orb" style="--index: 0"></div>
+      <div class="site-loader__orb" style="--index: 1"></div>
+      <div class="site-loader__orb" style="--index: 2"></div>
+      <div class="site-loader__orb" style="--index: 3"></div>
+      <div class="site-loader__orb" style="--index: 4"></div>
+    </div>
+  </div>
+
   <header class="site-header">
     <nav class="site-nav" aria-label="Main navigation">
       <a class="site-nav__brand" href="#home" aria-label="Digvijay home">
-        <span class="site-nav__brand-mark" aria-hidden="true"></span>
-        <span>Digvijay</span>
+        <img src="assets/digvijay.svg" width="112" height="40" alt="Digvijay" />
       </a>
       <button class="site-nav__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
         aria-controls="primary-navigation">
@@ -26,6 +41,7 @@
         <span></span>
       </button>
       <div class="site-nav__links" id="primary-navigation">
+        <a class="site-nav__link" href="#about">About</a>
         <a class="site-nav__link" href="#services">Services</a>
         <a class="site-nav__link" href="#projects">Work</a>
         <a class="site-nav__link site-nav__contact" href="#contact">Contact</a>
@@ -35,60 +51,104 @@
 
   <div class="introduction-container" id="home">
     <div class="introduction-left">
-      <div class="introduction-left-top">
-        <div class="introduction-left-top-left">
-          <div class="intro-icon">
-            <img src="assets/headshot_1.png" alt="logo" loading="lazy" decoding="async" />
-          </div>
-          <div class="intro-text">
-            <h1>Hi, I am Digvijay</h1>
-            <h2 class="text-gray">Frontend Web Developer</h2>
-          </div>
-        </div>
-        <div class="introduction-left-top-right">
-          <a class="icon hover-effect" href="https://www.linkedin.com/in/digvijay-bamaniya-778287282/"
-            aria-label="Digvijay on LinkedIn" target="_blank" rel="noopener noreferrer">
-            <i class="ri-linkedin-fill" aria-hidden="true"></i>
-          </a>
-          <a class="icon hover-effect" href="https://github.com/developerdigvijay" aria-label="Digvijay on GitHub"
-            target="_blank" rel="noopener noreferrer">
-            <i class="ri-github-fill" aria-hidden="true"></i>
+      <div class="intro-text">
+        <p class="intro-greeting">Hi, I’m</p>
+        <h1>Digvijay Bamaniya</h1>
+        <p class="intro-role">Frontend Web Developer</p>
+      </div>
+      <div class="intro-description">
+        <p>I build responsive websites and apps with HTML, CSS, and JavaScript.</p>
+        <p>I’m open to frontend roles and freelance projects.</p>
+      </div>
+      <div class="intro-links">
+        <div class="intro-actions">
+          <!--
+            From Uiverse.io by cssbuttons-io - https://uiverse.io/cssbuttons-io/slippery-jellyfish-67
+            MIT License, Copyright (c) cssbuttons-io (cssbuttons.io)
+          -->
+          <a class="intro-projects" href="#projects">
+            View Projects
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v16m-7-7 7 7 7-7" />
+            </svg>
           </a>
           <!--
             From Uiverse.io by marcelodolza - https://uiverse.io/marcelodolza/pretty-goose-7
             MIT License, Copyright (c) marcelodolza (Marcelo Dolza)
           -->
-          <button class="pearl-button" type="button" onclick="window.location.href='mailto:itachikana2424@gmail.com'"
-            aria-label="Send Digvijay an email">
+          <a class="pearl-button" href="assets/documents/DIGVIJAYSINH J BAMANIYA_2026_RESUME.pdf" download
+            aria-label="Download Resume (PDF)">
             <span class="pearl-button__wrap">
               <span class="pearl-button__label">
                 <span aria-hidden="true">✧</span>
                 <span aria-hidden="true">✦</span>
-                Get In Touch
+                Download Resume
               </span>
             </span>
-          </button>
+          </a>
         </div>
-      </div>
-      <div class="introduction-left-bottom">
-        <div class="introduction-left-bottom-top">
-          <h2>
-            I build <span class="timeless">responsive</span> websites,
-            interactive interfaces, and landing pages.
-          </h2>
-        </div>
-        <div class="introduction-left-bottom-bottom">
-          <p>
-            I focus on clear, easy-to-use web experiences with HTML, CSS, and JavaScript.
-            Open to frontend roles and freelance projects.
-          </p>
+        <div class="intro-socials">
+          <a href="https://www.linkedin.com/in/digvijay-bamaniya-778287282/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="2.5" />
+              <path d="M8 10.5V16M12 16v-5.5M12 13c0-1.6 1-2.6 2.4-2.6s2.1.9 2.1 2.4V16" />
+              <circle cx="8" cy="7.7" r=".55" fill="currentColor" />
+            </svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/developerdigvijay" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+            </svg>
+            GitHub
+          </a>
         </div>
       </div>
     </div>
     <div class="introduction-right">
       <img src="assets/headshot_2.png" alt="Portrait of Digvijay" loading="lazy" decoding="async" />
+      <canvas class="portrait-particles" aria-hidden="true"></canvas>
     </div>
   </div>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about__bio">
+      <h2 id="about-title">About Me</h2>
+      <p class="about__lead">
+        I’m Digvijay—a BCA graduate and self‑driven developer from <span>Godhra, Gujarat.</span>
+      </p>
+      <p>
+        My interest in technology goes beyond just writing code. I care about how tools feel to use and how
+        automation and AI can make everyday tasks faster and smarter.
+      </p>
+      <p>
+        Over the past few years, I’ve balanced formal studies with hands‑on building—shipping web projects on
+        Vercel, maintaining code repositories on GitHub, and building custom downloader utilities in Python and
+        JavaScript. I’m currently focused on deepening my software engineering foundation while preparing for
+        upcoming management and technical milestones.
+      </p>
+    </div>
+
+    <div class="about__details">
+      <h3>What I Work With</h3>
+      <dl>
+        <dt>Web Development</dt>
+        <dd>HTML, CSS, JavaScript, Responsive Design, Vercel</dd>
+        <dt>Scripting &amp; Tools</dt>
+        <dd>Python, Automation Scripts, Git &amp; GitHub</dd>
+        <dt>Exploring</dt>
+        <dd>Artificial Intelligence, Modern Developer Workflows, Full‑Stack Concepts</dd>
+      </dl>
+
+      <h3>Currently</h3>
+      <ul>
+        <li>Building personal web projects and open‑source utilities</li>
+        <li>Diving deeper into computer science and software development</li>
+        <li>Looking for opportunities to contribute, learn, and grow on a tech team</li>
+      </ul>
+    </div>
+  </section>
 
   <!--
     From Uiverse.io by SouravBandyopadhyay - https://uiverse.io/SouravBandyopadhyay/giant-squid-24
@@ -101,7 +161,11 @@
     </div>
     <div class="worked-with-services">
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" />
+          </svg>
+        </div>
         <p class="service-number">01.</p>
         <h3>Websites &amp; Web Applications</h3>
         <p class="service-description">Modern, responsive websites and interactive web applications built for real-world
@@ -114,7 +178,11 @@
         </ul>
       </article>
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5" />
+          </svg>
+        </div>
         <p class="service-number">02.</p>
         <h3>UI Implementation</h3>
         <p class="service-description">Turning creative designs and Figma concepts into pixel-perfect, functional
@@ -127,7 +195,12 @@
         </ul>
       </article>
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 7V5a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h9m-3 0v3m-3 0h6" />
+            <rect x="15" y="10" width="7" height="11" rx="1.5" />
+          </svg>
+        </div>
         <p class="service-number">03.</p>
         <h3>Responsive Web Design</h3>
         <p class="service-description">Websites that look and work beautifully across desktops, tablets and mobile
@@ -140,7 +213,12 @@
         </ul>
       </article>
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M6 10a6 6 0 1 1 11-2M9 14V8a1.75 1.75 0 0 1 3.5 0v3l5 1.25a3 3 0 0 1 2.25 3.25L19 21H10l-5-6a1.7 1.7 0 0 1 2.5-2.25L9 14Z" />
+          </svg>
+        </div>
         <p class="service-number">04.</p>
         <h3>Interactive Experiences</h3>
         <p class="service-description">Engaging interfaces with animations, transitions, dynamic components and smooth
@@ -152,7 +230,12 @@
         </ul>
       </article>
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="M2 9h20M6 13h8m-8 3h4" />
+          </svg>
+        </div>
         <p class="service-number">05.</p>
         <h3>Landing Pages</h3>
         <p class="service-description">Modern landing pages designed to communicate ideas, showcase products and drive
@@ -164,7 +247,12 @@
         </ul>
       </article>
       <article class="service-card uiverse-service-card">
-        <div class="uiverse-card-corner" aria-hidden="true"><span>→</span></div>
+        <div class="uiverse-card-corner" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 19a10 10 0 1 1 16 0H4Zm8-5 5-5" />
+            <circle cx="12" cy="14" r="1.3" fill="currentColor" />
+          </svg>
+        </div>
         <p class="service-number">06.</p>
         <h3>Website Optimization</h3>
         <p class="service-description">Improving website performance, accessibility, usability and loading experience.
@@ -177,21 +265,6 @@
       </article>
     </div>
   </section>
-
-  <div class="browse-my-work">
-    <div class="browse-my-work-left">
-      <img src="assets/headshot_3.png" alt="Abstract dark workspace illustration" loading="lazy" />
-      <!-- <span>image</span> -->
-    </div>
-    <div class="browse-my-work-right">
-      <h2>Thoughtful frontend, built for people</h2>
-      <p>
-        I enjoy turning ideas into responsive websites and approachable interfaces.
-        My focus is on making the experience feel clear and simple from the first click.
-      </p>
-      <a class="browse-link" href="#projects">Browse my work <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-    </div>
-  </div>
 
   <section id="projects" aria-labelledby="project-title">
     <div class="project-text">
@@ -382,55 +455,86 @@
     </button>
   </section>
 
-  <!-- Open to opportunities -->
-  <div class="browse-my-work">
-    <div class="browse-my-work-right">
-      <h2>Open to <span class="timeless">opportunities</span></h2>
-      <div class="how">
-        <div class="how-left">
-          <h5>Frontend roles</h5>
-          <p class="text-gray">
-            I’m looking for opportunities to build responsive websites and thoughtful user interfaces.
-          </p>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Let’s build something <span class="timeless">together.</span></h2>
+    <p>I’m open to frontend developer roles, freelance projects, and exciting collaborations.</p>
+    <a class="contact__cta" href="mailto:digvijaybamaniya24@gmail.com">
+      Get in touch
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </svg>
+    </a>
+    <div class="contact__email">
+      <a href="mailto:digvijaybamaniya24@gmail.com">digvijaybamaniya24<wbr>@gmail.com</a>
+      <button type="button" class="contact__copy" aria-label="Copy email address" title="Copy email address" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="8" y="8" width="13" height="13" rx="2" />
+          <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1" />
+        </svg>
+      </button>
+      <span class="contact__status" role="status"></span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__columns">
+      <div class="footer__identity">
+        <p class="footer__label">&copy; <span class="footer__year">2026</span> Digvijay </p>
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/digvijay-bamaniya-778287282/" aria-label="Digvijay on LinkedIn"
+            target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="2.5" />
+              <path d="M8 10.5V16M12 16v-5.5M12 13c0-1.6 1-2.6 2.4-2.6s2.1.9 2.1 2.4V16" />
+              <circle cx="8" cy="7.7" r=".55" fill="currentColor" />
+            </svg>
+            <span aria-hidden="true">LinkedIn</span>
+          </a>
+          <a href="https://github.com/developerdigvijay" aria-label="Digvijay on GitHub" target="_blank"
+            rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+            </svg>
+            <span aria-hidden="true">GitHub</span>
+          </a>
         </div>
-        <div class="how-right">
-          <h5>Freelance projects</h5>
-          <p class="text-gray">
-            Available to collaborate on landing pages and interactive web experiences.
-          </p>
-        </div>
+        <p>Developed by <a href="https://github.com/developerdigvijay" target="_blank"
+            rel="noopener noreferrer">Digvijay</a></p>
+        <p>Design inspiration from <a href="https://clientele.framer.website/" target="_blank"
+            rel="noopener noreferrer">Framer</a></p>
       </div>
-      <a class="browse-link contact-link" href="mailto:itachikana2424@gmail.com" id="contact">
-        Get in touch <i class="ri-arrow-right-line" aria-hidden="true"></i>
-      </a>
-    </div>
-    <div class="browse-my-work-left">
-      <img src="assets/headshot_1.png" alt="Portrait of Digvijay" loading="lazy" />
-    </div>
-  </div>
 
-  <div class="footer">
-    <h2>GUJARAT</h2>
-    <p>India</p>
-    <a href="mailto:digvijaybamaniya24@gmail.com">digvijaybamaniya24@gmail.com</a>
-    <span>
-      <a href="https://www.linkedin.com/in/digvijay-bamaniya-778287282/" aria-label="Digvijay on LinkedIn"
-        target="_blank" rel="noopener noreferrer"><i class="ri-linkedin-fill hover-effect" aria-hidden="true"></i></a>
-      <a href="https://github.com/developerdigvijay" aria-label="Digvijay on GitHub" target="_blank"
-        rel="noopener noreferrer"><i class="ri-github-fill hover-effect" aria-hidden="true"></i></a>
-    </span>
-  </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <h2 class="footer__label">Explore</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+      </nav>
 
-  <div class="footer-copyright">
-    <p>
-      <span class="text-gray">Developed by</span>
-      <a href="https://github.com/developerdigvijay" target="_blank" rel="noopener noreferrer">Digvijay</a>
-    </p> &nbsp; &nbsp;
-    <p>
-    <p>Design inspiration from <a href="https://clientele.framer.website/" target="_blank"
-        rel="noopener noreferrer">Framer</a></p>
-  </div>
+      <div class="footer__contact">
+        <h2 class="footer__label">Get in touch</h2>
+        <a href="mailto:digvijaybamaniya24@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="2" />
+            <path d="m3 6 9 7 9-7" />
+          </svg>
+          <span>digvijaybamaniya24<wbr>@gmail.com</span>
+        </a>
+        <p>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.6" />
+          </svg>
+          Gujarat, India
+        </p>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">Digvijay</div>
+  </footer>
   <script src="JS/script.js"></script>
+  <script src="JS/portrait.js" defer></script>
 </body>
 
 </html>
