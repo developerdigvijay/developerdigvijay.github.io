@@ -339,6 +339,37 @@ body:has(> .site-header) {
     gap: 12px;
 }
 
+/* Start as the loader fades and the portrait begins to form. */
+.intro-text > *,
+.intro-description,
+.intro-actions,
+.intro-socials {
+    animation: intro-reveal 540ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    animation-delay: calc(1100ms + var(--intro-step, 0) * 80ms);
+}
+
+.intro-text h1 { --intro-step: 1; }
+.intro-role { --intro-step: 2; }
+.intro-description { --intro-step: 3; }
+.intro-actions { --intro-step: 4; }
+.intro-socials { --intro-step: 5; }
+
+@keyframes intro-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+    .intro-text > *,
+    .intro-description,
+    .intro-actions,
+    .intro-socials {
+        animation: none;
+    }
+}
+
 .intro-socials a {
     display: inline-flex;
     align-items: center;
@@ -417,6 +448,16 @@ body:has(> .site-header) {
 
 .intro-projects svg {
     font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .intro-projects svg {
+        transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .intro-projects:active svg {
+        transform: translateY(2px);
+    }
 }
 
 @media (min-width: 1024px) and (max-width: 1080px) {
