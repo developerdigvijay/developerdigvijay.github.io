@@ -1,7 +1,3 @@
-const particlePool = [];
-const maxParticles = 50;
-let lastTime = 0;
-
 const menuToggle = document.querySelector('.site-nav__toggle');
 const navLinks = document.querySelector('.site-nav__links');
 
@@ -37,16 +33,24 @@ document.addEventListener('keydown', event => {
     }
 });
 
+document.addEventListener('click', event => {
+    if (menuToggle.getAttribute('aria-expanded') === 'true'
+        && !event.target.closest('.site-nav')) {
+        setNavigationOpen(false);
+    }
+});
+
 window.addEventListener('resize', () => {
     if (window.innerWidth >= 768 && menuToggle.getAttribute('aria-expanded') === 'true') {
         setNavigationOpen(false);
     }
 });
 
-const navigationSections = document.querySelectorAll('#home, #about, #services, #projects, #contact');
+const navigationSections = document.querySelectorAll('#home, #about, #services, #projects, #contact, #footer');
 
 function setCurrentNavigation(sectionId) {
-    navigationAnchors.forEach(link => {
+    const footerNavigationAnchors = document.querySelectorAll('.footer__nav a[href^="#"]');
+    [...navigationAnchors, ...footerNavigationAnchors].forEach(link => {
         if (link.hash === `#${sectionId}`) {
             link.setAttribute('aria-current', 'location');
         } else {
@@ -93,11 +97,12 @@ if (extraProjects.length > 0) {
         const expand = projectsToggle.getAttribute('aria-expanded') === 'false';
         setProjectsExpanded(expand);
         if (expand) {
-            extraProjects[0].tabIndex = -1;
-            extraProjects[0].focus();
+            const firstRevealedHeading = extraProjects[0].querySelector('.card-title');
+            firstRevealedHeading.tabIndex = -1;
+            firstRevealedHeading.focus();
         } else {
-            projectsToggle.focus();
-            projectsToggle.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+            projectsToggle.focus({ preventScroll: true });
+            projectsToggle.scrollIntoView({ block: 'center', behavior: 'instant' });
         }
     });
 }
@@ -122,33 +127,6 @@ if (copyEmail && navigator.clipboard?.writeText) {
     });
 }
 
-function createParticle() {
-    if (particlePool.length >= maxParticles) return;
-
-    const particle = document.createElement('div');
-    particle.className = 'particle';
-    particle.style.left = Math.random() * window.innerWidth + 'px';
-    particle.style.top = Math.random() * window.innerHeight + 'px';
-    particle.style.animationDuration = (Math.random() * 2 + 2) + 's';
-    document.body.appendChild(particle);
-    particlePool.push(particle);
-
-    particle.addEventListener('animationend', () => {
-        particle.remove();
-        const index = particlePool.indexOf(particle);
-        if (index > -1) particlePool.splice(index, 1);
-    });
-}
-
-function animateParticles(currentTime) {
-    if (currentTime - lastTime > 100) { // ~10fps for particles
-        createParticle();
-        lastTime = currentTime;
-    }
-    requestAnimationFrame(animateParticles);
-}
-
-requestAnimationFrame(animateParticles);
 // Intersection Observer for scroll animations
 const observerOptions = {
     root: null,
@@ -175,9 +153,6 @@ const sections = document.querySelectorAll(`
 sections.forEach(section => {
     observer.observe(section);
 });
-
-// Smooth scroll restoration
-history.scrollRestoration = 'manual';
 
 function initBeamFooter(footer) {
     if (!footer) return;

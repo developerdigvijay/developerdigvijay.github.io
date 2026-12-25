@@ -17,13 +17,11 @@
     <strong>404</strong>
     <h1>Page not found</h1>
     <p>This page may have moved or the link may be incorrect.</p>
-    <a href="./index.html" id="home">Return to the portfolio</a>
+    <a href="/" id="home">Return to the portfolio</a>
   </main>
   <script>
-    if (location.hostname === 'ellioteld.github.io') {
-      document.getElementById('home').href = '/Portfolio/';
-    } else if (location.protocol !== 'file:') {
-      document.getElementById('home').href = '/';
+    if (location.protocol === 'file:') {
+      document.getElementById('home').href = './index.html';
     }
   </script>
 </body>

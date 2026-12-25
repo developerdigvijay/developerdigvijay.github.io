@@ -6,10 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
     content="Digvijay is a frontend developer building responsive websites, interactive interfaces, and landing pages." />
-  <title>Digvijay | Frontend Developer</title>
+  <link rel="canonical" href="https://developerdigvijay.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Digvijay | Frontend Developer" />
+  <meta property="og:description"
+    content="Digvijay is a frontend developer building responsive websites, interactive interfaces, and landing pages." />
+  <meta property="og:url" content="https://developerdigvijay.github.io/" />
+  <meta property="og:image" content="https://developerdigvijay.github.io/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Digvijay | Frontend Developer" />
+  <meta name="twitter:description"
+    content="Digvijay is a frontend developer building responsive websites, interactive interfaces, and landing pages." />
+  <meta name="twitter:image" content="https://developerdigvijay.github.io/assets/og-image.png" />
+  <title>Digvijay | Frontend Engineer</title>
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
   <link rel="stylesheet" href="CSS/style.css" />
 
 </head>
@@ -44,6 +55,7 @@
         <a class="site-nav__link" href="#about">About</a>
         <a class="site-nav__link" href="#services">Services</a>
         <a class="site-nav__link" href="#projects">Work</a>
+        <a class="site-nav__link" href="#footer">Explore</a>
         <a class="site-nav__link site-nav__contact" href="#contact">Contact</a>
       </div>
     </nav>
@@ -107,7 +119,8 @@
       </div>
     </div>
     <div class="introduction-right">
-      <img src="assets/headshot_2.png" alt="Portrait of Digvijay" loading="lazy" decoding="async" />
+      <img src="assets/headshot_2.webp" width="1200" height="1200" alt="Portrait of Digvijay" loading="eager"
+        fetchpriority="high" decoding="async" onerror="this.onerror=null; this.src='assets/headshot_2.png';" />
       <canvas class="portrait-particles" aria-hidden="true"></canvas>
     </div>
   </div>
@@ -272,10 +285,8 @@
     </div>
     <div class="project-grid" id="project-list">
       <article class="card">
-        <a href="https://developerdigvijay.github.io/Portfolio-Maker/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/projects/portfolio-maker.webp"
-            alt="Portfolio Maker homepage with its create-portfolio call to action" loading="lazy" decoding="async" />
-        </a>
+        <img src="assets/projects/portfolio-maker.webp"
+          alt="Portfolio Maker homepage with its create-portfolio call to action" loading="lazy" decoding="async" />
         <h3 class="card-title">Portfolio Maker</h3>
         <div class="card-description">
           A web app for creating personal portfolios. Built with HTML, CSS, and JavaScript, with a focus on an
@@ -336,9 +347,9 @@
         </ul>
 
         <div class="project-links">
-          <a href="https://developerdigvijay.github.io/Boss-coder/" target="_blank" rel="noopener noreferrer">
-            Live demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
-          </a>
+          <span class="project-link-status" title="Live demo temporarily unavailable">
+            Live demo unavailable
+          </span>
 
           <a href="https://github.com/developerdigvijay/Boss-coder" target="_blank" rel="noopener noreferrer">
             GitHub <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
@@ -439,9 +450,9 @@
           <li>Track playback with an adjustable progress bar</li>
         </ul>
         <div class="project-links">
-          <a href="https://developerdigvijay.github.io/SpotifyMyVersion/" target="_blank" rel="noopener noreferrer">Live
-            demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <span class="project-link-status" title="Live demo temporarily unavailable">
+            Live demo unavailable
+          </span>
           <a href="https://github.com/developerdigvijay/SpotifyMyVersion" target="_blank"
             rel="noopener noreferrer">GitHub
             <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
@@ -476,7 +487,7 @@
     </div>
   </section>
 
-  <footer class="footer">
+  <footer class="footer" id="footer">
     <div class="footer__columns">
       <div class="footer__identity">
         <p class="footer__label">&copy; <span class="footer__year">2026</span> Digvijay </p>

@@ -5,7 +5,9 @@
 
     const card = canvas.parentElement;
     const photo = card.querySelector('img');
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const enabled = matchMedia(
+        'screen and (min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)'
+    );
 
     const vertex = `
         attribute vec4 aPoint; // image coordinates, luminance and rim
@@ -182,7 +184,7 @@
 
     function update() {
         cancelAnimationFrame(frame);
-        if (!inView || document.hidden || reduced.matches || !photo.naturalWidth || draw === null) {
+        if (!enabled.matches || !inView || document.hidden || !photo.naturalWidth || draw === null) {
             target = null;
             card.classList.remove('has-particles');
             return;
@@ -208,7 +210,7 @@
     }
 
     function follow(event) {
-        if (!draw || reduced.matches) return;
+        if (!draw) return;
         const rect = canvas.getBoundingClientRect();
         const side = portraitSize(rect.width, rect.height);
         target = {
@@ -221,25 +223,44 @@
         }
     }
 
-    card.addEventListener('pointermove', follow);
-    card.addEventListener('pointerdown', follow);
-    card.addEventListener('pointerleave', () => { target = null; });
-    card.addEventListener('pointercancel', () => { target = null; });
-    canvas.addEventListener('webglcontextlost', event => {
-        event.preventDefault();
-        cancelAnimationFrame(frame);
-        card.classList.remove('has-particles');
-        draw = null;
-    });
-    canvas.addEventListener('webglcontextrestored', () => {
-        draw = undefined;
-        update();
-    });
-    photo.addEventListener('load', update);
-    reduced.addEventListener('change', update);
-    document.addEventListener('visibilitychange', update);
-    new IntersectionObserver(([entry]) => {
-        inView = entry.isIntersecting;
-        update();
-    }).observe(card);
+    function watchPortrait() {
+        const controller = new AbortController();
+        const { signal } = controller;
+        card.addEventListener('pointermove', follow, { signal });
+        card.addEventListener('pointerdown', follow, { signal });
+        card.addEventListener('pointerleave', () => { target = null; }, { signal });
+        card.addEventListener('pointercancel', () => { target = null; }, { signal });
+        canvas.addEventListener('webglcontextlost', event => {
+            event.preventDefault();
+            draw = null;
+            update();
+        }, { signal });
+        canvas.addEventListener('webglcontextrestored', () => {
+            draw = undefined;
+            update();
+        }, { signal });
+        photo.addEventListener('load', update, { signal });
+        document.addEventListener('visibilitychange', update, { signal });
+        const observer = new IntersectionObserver(([entry]) => {
+            inView = entry.isIntersecting;
+            update();
+        });
+        observer.observe(card);
+
+        return () => {
+            controller.abort();
+            observer.disconnect();
+            inView = false;
+            update();
+        };
+    }
+
+    let stopWatching;
+    function syncPortrait() {
+        stopWatching?.();
+        stopWatching = enabled.matches ? watchPortrait() : undefined;
+    }
+
+    enabled.addEventListener('change', syncPortrait);
+    syncPortrait();
 })();
