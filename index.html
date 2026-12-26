@@ -22,6 +22,7 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
   <link rel="stylesheet" href="CSS/style.css" />
+  <script src="JS/entrance.js" defer></script>
 
 </head>
 
@@ -52,9 +53,9 @@
         <span></span>
       </button>
       <div class="site-nav__links" id="primary-navigation">
+        <a class="site-nav__link" href="#projects">Work</a>
         <a class="site-nav__link" href="#about">About</a>
         <a class="site-nav__link" href="#services">Services</a>
-        <a class="site-nav__link" href="#projects">Work</a>
         <a class="site-nav__link" href="#footer">Explore</a>
         <a class="site-nav__link site-nav__contact" href="#contact">Contact</a>
       </div>
@@ -125,40 +126,217 @@
     </div>
   </div>
 
+  <section id="projects" aria-labelledby="project-title">
+    <div class="project-text">
+      <h2 id="project-title">My Projects</h2>
+    </div>
+    <div class="project-grid" id="project-list">
+      <article class="card">
+        <img src="assets/projects/portfolio-maker.webp"
+          alt="Portfolio Maker homepage with its create-portfolio call to action" loading="lazy" decoding="async" />
+        <h3 class="card-title">Portfolio Maker</h3>
+        <div class="card-description">
+          A web app for creating personal portfolios. Built with HTML, CSS, and JavaScript, with a focus on an
+          approachable user experience.
+        </div>
+        <ul class="project-features">
+          <li>Choose a portfolio template</li>
+          <li>Edit skills, projects, and experience</li>
+          <li>Download the finished portfolio as a PDF</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/Portfolio-Maker/" target="_blank" rel="noopener noreferrer">Live
+            demo
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/Portfolio-Maker" target="_blank"
+            rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <!-- Project 2 -->
+      <article class="card">
+        <img src="assets/projects/the_daily_news.png" alt="The Daily News homepage with its news feed" loading="lazy"
+          decoding="async" />
+        <h3 class="card-title">The Daily News</h3>
+        <div class="card-description">
+          A responsive site for browsing the latest news. It uses HTML, CSS, and vanilla JavaScript with no external
+          dependencies.
+        </div>
+        <ul class="project-features">
+          <li>Search and filter stories by category</li>
+          <li>Read articles loaded from client-side data</li>
+          <li>Trending counts update every five seconds</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/The-daily-news/index.html" target="_blank"
+            rel="noopener noreferrer">Live demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/The-daily-news" target="_blank" rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <!-- Project 3 -->
+      <article class="card">
+        <img src="assets/projects/boss_coder.png" alt="Boss Coder educational website homepage" loading="lazy"
+          decoding="async" />
+
+        <h3 class="card-title">Boss Coder</h3>
+
+        <div class="card-description">
+          A coding education site with a simple layout that helps learners browse programming topics.
+        </div>
+
+        <ul class="project-features">
+          <li>Programming-focused educational interface</li>
+          <li>Clean and structured content presentation</li>
+          <li>Modern landing page design</li>
+        </ul>
+
+        <div class="project-links">
+          <a href="https://github.com/developerdigvijay/Boss-coder" target="_blank" rel="noopener noreferrer"
+            aria-label="View on GitHub — Boss Coder">
+            View on GitHub <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+      <!-- Project 4 -->
+      <article class="card">
+        <img src="assets/projects/focus-timer.png" alt="Focus Timer countdown with work and break presets"
+          loading="lazy" decoding="async" />
+        <h3 class="card-title">Focus Timer</h3>
+        <p class="card-description">A Pomodoro timer built with HTML, CSS and JavaScript for alternating focused work
+          and breaks.</p>
+        <ul class="project-features">
+          <li>Choose a 25-minute work session or a 5- or 15-minute break</li>
+          <li>Set a custom timer from 1 to 60 minutes</li>
+          <li>Start, pause or reset the countdown</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/Focus-Timer/" target="_blank" rel="noopener noreferrer">Live demo
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/Focus-Timer" target="_blank" rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article class="card">
+        <img src="assets/projects/spider-ui-demo.jpg" alt="Spider UI dark portfolio concept preview" loading="lazy"
+          decoding="async" />
+        <h3 class="card-title">Spider UI Demo</h3>
+        <p class="card-description">A cinematic, dark-mode developer portfolio built with HTML, CSS and JavaScript,
+          featuring motion, depth and a bold visual identity.</p>
+        <ul class="project-features">
+          <li>Animated hero with glitch-inspired visual effects</li>
+          <li>Smooth reveal-on-scroll and interactive hover details</li>
+          <li>Responsive, dependency-free single-page design</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/spider-ui-demo/" target="_blank" rel="noopener noreferrer">Live
+            demo
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/spider-ui-demo" target="_blank" rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <!-- Project 6 -->
+      <article class="card">
+        <img src="assets/projects/forza-fan-edition.png" alt="Forza Horizon 6 fan site with a live race dashboard"
+          loading="lazy" decoding="async" />
+        <h3 class="card-title">Forza Horizon 6 Fan Edition</h3>
+        <p class="card-description">A fan-made Forza showcase with neon visuals, racing animations, and a tour of
+          the cars and Japan-inspired world.</p>
+        <ul class="project-features">
+          <li>Live race dashboard with speed, gear and weather details</li>
+          <li>Car roster with performance stats</li>
+          <li>Explore Japan-inspired locations and a screenshot gallery</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/Forza_6_fan_edition/" target="_blank"
+            rel="noopener noreferrer">Live demo
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/Forza_6_fan_edition" target="_blank"
+            rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <!-- Project 7 -->
+      <article class="card">
+        <img src="assets/projects/lens-review.webp" alt="Lens review platform homepage with product search and ratings"
+          loading="lazy" decoding="async" />
+        <h3 class="card-title">Lens</h3>
+        <p class="card-description">A review discovery platform that helps people find useful opinions and make
+          better-informed choices about products, places and more.</p>
+        <ul class="project-features">
+          <li>Search reviews by product, place or topic</li>
+          <li>Browse trending reviews and community picks</li>
+          <li>Explore recommendations by interest</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://developerdigvijay.github.io/Lens/" target="_blank" rel="noopener noreferrer">Live demo
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="https://github.com/developerdigvijay/Lens" target="_blank" rel="noopener noreferrer">GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 8 -->
+      <article class="card">
+        <img src="assets/projects/spotify-weekend.jpg" alt="The Weeknd playlist artwork for a Spotify-inspired player"
+          loading="lazy" decoding="async" />
+        <h3 class="card-title">Spotify My Version</h3>
+        <p class="card-description">A Spotify-inspired music player centered on a playlist of The Weeknd tracks, with a
+          familiar layout and interactive playback controls.</p>
+        <ul class="project-features">
+          <li>Browse and select tracks from the playlist</li>
+          <li>Play, pause or skip between songs</li>
+          <li>Track playback with an adjustable progress bar</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/developerdigvijay/SpotifyMyVersion" target="_blank" rel="noopener noreferrer"
+            aria-label="View on GitHub — Spotify My Version">
+            View on GitHub <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <button class="projects-toggle" type="button" aria-controls="project-list" aria-expanded="false" hidden>
+      Show more projects
+    </button>
+  </section>
+
   <section class="about" id="about" aria-labelledby="about-title">
     <div class="about__bio">
       <h2 id="about-title">About Me</h2>
       <p class="about__lead">
-        I’m Digvijay—a BCA graduate and self‑driven developer from <span>Godhra, Gujarat.</span>
+        I’m Digvijay, a frontend engineer and BCA graduate from <span>Godhra, Gujarat.</span>
       </p>
       <p>
-        My interest in technology goes beyond just writing code. I care about how tools feel to use and how
-        automation and AI can make everyday tasks faster and smarter.
+        I like making everyday tasks simpler. I built Portfolio Maker so people can turn their projects and
+        experience into a PDF without designing a layout from scratch.
       </p>
       <p>
-        Over the past few years, I’ve balanced formal studies with hands‑on building—shipping web projects on
-        Vercel, maintaining code repositories on GitHub, and building custom downloader utilities in Python and
-        JavaScript. I’m currently focused on deepening my software engineering foundation while preparing for
-        upcoming management and technical milestones.
+        I also build tools in Python and JavaScript to automate downloads.
       </p>
     </div>
 
     <div class="about__details">
       <h3>What I Work With</h3>
       <dl>
-        <dt>Web Development</dt>
-        <dd>HTML, CSS, JavaScript, Responsive Design, Vercel</dd>
-        <dt>Scripting &amp; Tools</dt>
-        <dd>Python, Automation Scripts, Git &amp; GitHub</dd>
-        <dt>Exploring</dt>
-        <dd>Artificial Intelligence, Modern Developer Workflows, Full‑Stack Concepts</dd>
+        <dt>Frontend</dt>
+        <dd>HTML, CSS, JavaScript, responsive design</dd>
+        <dt>Automation</dt>
+        <dd>Python, JavaScript</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitHub, Vercel</dd>
       </dl>
 
       <h3>Currently</h3>
       <ul>
-        <li>Building personal web projects and open‑source utilities</li>
-        <li>Diving deeper into computer science and software development</li>
-        <li>Looking for opportunities to contribute, learn, and grow on a tech team</li>
+        <li>Building open-source utilities</li>
+        <li>Studying computer science fundamentals</li>
+        <li>Exploring full-stack development and AI tools</li>
       </ul>
     </div>
   </section>
@@ -279,193 +457,6 @@
     </div>
   </section>
 
-  <section id="projects" aria-labelledby="project-title">
-    <div class="project-text">
-      <h2 id="project-title">My Projects</h2>
-    </div>
-    <div class="project-grid" id="project-list">
-      <article class="card">
-        <img src="assets/projects/portfolio-maker.webp"
-          alt="Portfolio Maker homepage with its create-portfolio call to action" loading="lazy" decoding="async" />
-        <h3 class="card-title">Portfolio Maker</h3>
-        <div class="card-description">
-          A web app for creating personal portfolios. Built with HTML, CSS, and JavaScript, with a focus on an
-          approachable user experience.
-        </div>
-        <ul class="project-features">
-          <li>Choose a portfolio template</li>
-          <li>Edit skills, projects, and experience</li>
-          <li>Download the finished portfolio as a PDF</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/Portfolio-Maker/" target="_blank" rel="noopener noreferrer">Live
-            demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/Portfolio-Maker" target="_blank"
-            rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-      <!-- Project 2 -->
-      <article class="card">
-        <img src="assets/projects/the_daily_news.png" alt="The Daily News homepage with its news feed" loading="lazy"
-          decoding="async" />
-        <h3 class="card-title">The Daily News</h3>
-        <div class="card-description">
-          A responsive, zero-dependency news experience built with vanilla HTML, CSS, and JavaScript. Browse the latest
-          stories, find articles with search and category filters, and follow a trending list that refreshes live.
-        </div>
-        <ul class="project-features">
-          <li>Search and filter stories by category</li>
-          <li>Open article pages populated from client-side data</li>
-          <li>See trending story counts refresh every five seconds</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/The-daily-news/index.html" target="_blank"
-            rel="noopener noreferrer">Live demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/The-daily-news" target="_blank" rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-      <!-- Project 3 -->
-      <article class="card">
-        <img src="assets/projects/boss_coder.png" alt="Boss Coder educational website homepage" loading="lazy"
-          decoding="async" />
-
-        <h3 class="card-title">Boss Coder</h3>
-
-        <div class="card-description">
-          A coding-focused educational website designed to present
-          programming and learning content through a clean, modern,
-          and user-friendly interface.
-        </div>
-
-        <ul class="project-features">
-          <li>Programming-focused educational interface</li>
-          <li>Clean and structured content presentation</li>
-          <li>Modern landing page design</li>
-        </ul>
-
-        <div class="project-links">
-          <span class="project-link-status" title="Live demo temporarily unavailable">
-            Live demo unavailable
-          </span>
-
-          <a href="https://github.com/developerdigvijay/Boss-coder" target="_blank" rel="noopener noreferrer">
-            GitHub <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
-          </a>
-        </div>
-      </article>
-      <!-- Project 4 -->
-      <article class="card">
-        <img src="assets/projects/focus-timer.png" alt="Focus Timer countdown with work and break presets"
-          loading="lazy" decoding="async" />
-        <h3 class="card-title">Focus Timer</h3>
-        <p class="card-description">A Pomodoro timer built with HTML, CSS and JavaScript for alternating focused work
-          and breaks.</p>
-        <ul class="project-features">
-          <li>Choose a 25-minute work session or a 5- or 15-minute break</li>
-          <li>Set a custom timer from 1 to 60 minutes</li>
-          <li>Start, pause or reset the countdown</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/Focus-Timer/" target="_blank" rel="noopener noreferrer">Live demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/Focus-Timer" target="_blank" rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <!-- Project 5 -->
-      <article class="card">
-        <img src="assets/projects/spider-ui-demo.jpg" alt="Spider UI dark portfolio concept preview" loading="lazy"
-          decoding="async" />
-        <h3 class="card-title">Spider UI Demo</h3>
-        <p class="card-description">A cinematic, dark-mode developer portfolio built with HTML, CSS and JavaScript,
-          featuring motion, depth and a bold visual identity.</p>
-        <ul class="project-features">
-          <li>Animated hero with glitch-inspired visual effects</li>
-          <li>Smooth reveal-on-scroll and interactive hover details</li>
-          <li>Responsive, dependency-free single-page design</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/spider-ui-demo/" target="_blank" rel="noopener noreferrer">Live
-            demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/spider-ui-demo" target="_blank" rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-      <!-- Project 6 -->
-      <article class="card">
-        <img src="assets/projects/forza-fan-edition.png" alt="Forza Horizon 6 fan site with a live race dashboard"
-          loading="lazy" decoding="async" />
-        <h3 class="card-title">Forza Horizon 6 Fan Edition</h3>
-        <p class="card-description">A cinematic fan-made Forza showcase with neon visuals, racing-inspired motion and
-          an immersive look at the game's cars and Japan-inspired world.</p>
-        <ul class="project-features">
-          <li>Live race dashboard with speed, gear and weather details</li>
-          <li>Car roster with performance stats</li>
-          <li>Explore Japan-inspired locations and a screenshot gallery</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/Forza_6_fan_edition/" target="_blank"
-            rel="noopener noreferrer">Live demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/Forza_6_fan_edition" target="_blank"
-            rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-      <!-- Project 7 -->
-      <article class="card">
-        <img src="assets/projects/lens-review.webp" alt="Lens review platform homepage with product search and ratings"
-          loading="lazy" decoding="async" />
-        <h3 class="card-title">Lens</h3>
-        <p class="card-description">A review discovery platform that helps people find useful opinions and make
-          better-informed choices about products, places and more.</p>
-        <ul class="project-features">
-          <li>Search reviews by product, place or topic</li>
-          <li>Browse trending reviews and community picks</li>
-          <li>Explore recommendations by interest</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://developerdigvijay.github.io/Lens/" target="_blank" rel="noopener noreferrer">Live demo
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-          <a href="https://github.com/developerdigvijay/Lens" target="_blank" rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <!-- Project 8 -->
-      <article class="card">
-        <img src="assets/projects/spotify-weekend.jpg" alt="The Weeknd playlist artwork for a Spotify-inspired player"
-          loading="lazy" decoding="async" />
-        <h3 class="card-title">Spotify My Version</h3>
-        <p class="card-description">A Spotify-inspired music player centered on a playlist of The Weeknd tracks, with a
-          familiar layout and interactive playback controls.</p>
-        <ul class="project-features">
-          <li>Browse and select tracks from the playlist</li>
-          <li>Play, pause or skip between songs</li>
-          <li>Track playback with an adjustable progress bar</li>
-        </ul>
-        <div class="project-links">
-          <span class="project-link-status" title="Live demo temporarily unavailable">
-            Live demo unavailable
-          </span>
-          <a href="https://github.com/developerdigvijay/SpotifyMyVersion" target="_blank"
-            rel="noopener noreferrer">GitHub
-            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-    </div>
-
-    <button class="projects-toggle" type="button" aria-controls="project-list" aria-expanded="false" hidden>
-      Show more projects
-    </button>
-  </section>
-
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">Let’s build something <span class="timeless">together.</span></h2>
     <p>I’m open to frontend developer roles, freelance projects, and exciting collaborations.</p>
@@ -519,9 +510,9 @@
       <nav class="footer__nav" aria-label="Footer navigation">
         <h2 class="footer__label">Explore</h2>
         <a href="#home">Home</a>
+        <a href="#projects">Work</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
       </nav>
 
       <div class="footer__contact">
